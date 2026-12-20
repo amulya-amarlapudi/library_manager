@@ -1,0 +1,11 @@
+PS C:\Users\Amulya Amarlapudi\Desktop\library_manager> & 'C:\Users\Amulya Amarlapudi\AppData\Local\Programs\Python\Python314\python.exe' '"c:/Users/Amulya Amarlapudi/Desktop/library_manager/main.py"'
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: Item Python 101 is not available
+Alice borrowed: DVD: Python DVD (Duration 120 minutes) (ID 3)
+Bob borrowed: Magazine: Python Magazine (Issue 45) (ID 2)
+Could not borrow: Item Python DVD is not available
+Could not borrow: Item Python 101 is not available
+Book: Python 101 by A. Rao (ID 1) -> late fee for 3 days: Rs 6
+Magazine: Python Magazine (Issue 45) (ID 2) -> late fee for 3 days: Rs 3
+DVD: Python DVD (Duration 120 minutes) (ID 3) -> late fee for 3 days: Rs 15
+Total items created: 3
